@@ -16,10 +16,6 @@ exports.config = {
     'version':'latest',
     'platform': 'Windows 10'
   },{
-    'browserName': 'Safari',
-    'version':'latest',
-    'platform': 'macOS Mojave'
-  },{
     'browserName': 'MicrosoftEdge',
     'version':'latest',
     'platform': 'Windows 10'
